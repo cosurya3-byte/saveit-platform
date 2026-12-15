@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: saveit-wealth-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    envVars:
+      - key: STOCKAI_API_URL
+        value: https://stockai-rcaf-backend-latest.onrender.com
+      - key: SAVEIT_DB_PATH
+        value: /tmp/saveit.db
